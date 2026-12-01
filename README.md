@@ -26,8 +26,8 @@ O projeto permite visualizar iPhones e acessórios cadastrados e gerenciar o est
 ## Testes
 
 ![GET](print/ListarGET.png)
-![POST](print/CadastrarPOST.png)
-![PUT](print/PUTatualizar.png)
+![POST](print/cadastrar.png)
+![PUT](print/atualizar.png)
 ![DELETE](print/DELETE.png)
 
 ## Banco de dados
